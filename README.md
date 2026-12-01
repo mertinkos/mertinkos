@@ -18,7 +18,7 @@ Currently I'm building **[StuMap](https://github.com/StuMap-App)** — a career-
 
 - 🎓 CS @ İzmir Institute of Technology (IZTECH)
 - 🚀 Building [StuMap](https://github.com/StuMap-App)
-- 🔐 Security-curious — member of Dijital Savunma
+- 🧠 ML & AI enthusiast
 - 🤝 1,200+ contributions in the last year
 
 ### 🛠 Tech stack
