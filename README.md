@@ -17,7 +17,7 @@ I'm a Computer Engineering student who likes to **build real products, not just 
 Currently I'm building **[StuMap](https://github.com/StuMap-App)** — a career-guidance platform that helps Turkish high-school students discover their path. It's a FastAPI modular monolith with a Flutter client, designed and documented with ADRs. I care about shipping clean, tested, production-ready software and working in a team.
 
 - 🎓 CS @ İzmir Institute of Technology (IZTECH)
-- 🚀 Building [StuMap](https://github.com/StuMap-App) (FastAPI + Flutter)
+- 🚀 Building [StuMap](https://github.com/StuMap-App)
 - 🔐 Security-curious — member of Dijital Savunma
 - 🤝 1,200+ contributions in the last year
 
